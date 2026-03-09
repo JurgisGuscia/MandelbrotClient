@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mandelbroto skaičiuoklė</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="container">
+    <h1>Mandelbroto skaičiuoklė</h1>
+
+    <div class="controls">
+        <button class="region-btn" data-region="klasikinis">Pagrindinis</button>
+        <button class="region-btn" data-region="jurosArkliai">Jūros arklių kanjonas</button>
+        <button class="region-btn" data-region="sunkus">"Sunki" zona</button>
+        <button class="region-btn" data-region="benchMark">Benchmarkas</button>
+    </div>
+    
+    <div class="statusWrapper">
+        <div class="status1">
+            <p id="statusText">Pasirinkti generavimo regioną.</p>
+            <ul id="timings"></ul>
+        </div>
+        
+        <div class="status2">
+            <p id="statusText">Serverio specifikacijos:</p>
+            <div class="infoFieldWrapper"><span class="title">Operacinė sistema </span><span class="spec">Windows 11 Home 64 bit</span></div>
+            <div class="infoFieldWrapper"><span class="title">Procesorius </span><span class="spec">Intel Core i9-11900KF @ 3.50GHz</span></div>
+            <div class="infoFieldWrapper"><span class="title">Branduoliai </span><span class="spec">8</span></div>
+            <div class="infoFieldWrapper"><span class="title">Loginiai procesoriai </span><span class="spec"> 16</span></div>
+            <div class="infoFieldWrapper"><span class="title">Atmintis </span><span class="spec">32GB</span></div>
+        </div>
+    </div>
+    <div class="image-panel">
+        <img id="mandelbrotImage" alt="Mandelbrot render will appear here" />
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
